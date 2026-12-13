@@ -85,7 +85,7 @@ $$
 ├── python/
 │   ├── pycross.py               # Обёртка на Python через ctypes
 │   ├── test_cross.py            # Тесты корректности на Python
-│   └── libcross_decomposition.so  # Артефакт сборки
+│   └── libcross_decomposition.so  # Динамическая библиотека ACA
 └── README.md
 ```
 
